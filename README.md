@@ -17,9 +17,9 @@ Funded by the European Union (ERC, REGAL, 101041487). Views and opinions express
 Each name links to that person's talks and posters.
 
 + PI: [A. Laestadius](https://github.com/ERC-REGAL/REGAL/tree/main/Talks/A.Laestadius)
-+ Researcher: [M.A. Csirik](https://github.com/ERC-REGAL/REGAL/tree/main/Talks/M.A.Csirik)
++ Former Postdoc/researcher (2023–2026): [M.A. Csirik](https://github.com/ERC-REGAL/REGAL/tree/main/Talks/M.A.Csirik)
 + Researcher: [M. Penz](https://github.com/ERC-REGAL/REGAL/tree/main/Talks/M.Penz)
-+ Researcher (2025–2026): [O.M. Bohle](https://github.com/ERC-REGAL/REGAL/tree/main/Talks/O.Bohle)
++ Former researcher (2025–2026): [O.M. Bohle](https://github.com/ERC-REGAL/REGAL/tree/main/Talks/O.Bohle)
 + Former PhD Research Fellow (2023–2026): [V.H. Bakkestuen](https://github.com/ERC-REGAL/REGAL/tree/main/Talks/V.Bakkestuen) (at the University of Geneva since 1 October 2026), defended the PhD thesis [*Mathematical and Theoretical Aspects of Density-Functional Theory*](https://hdl.handle.net/11250/5519168) on 8 June 2026
 + PhD Research Fellow: [M. Lotfigolian](https://github.com/ERC-REGAL/REGAL/tree/main/Talks/M.Lotfigolian)
 + PhD Research Fellow: [V. Falmår](https://github.com/ERC-REGAL/REGAL/tree/main/Talks/V.Falmar)
