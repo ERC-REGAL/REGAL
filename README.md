@@ -117,6 +117,11 @@ Each name links to that person's talks and posters.
 + Preprint: *Counterexamples to the total-current Hohenberg–Kohn conjecture* available on [arXiv:2610.27294](https://arxiv.org/abs/2610.27294) **\[math-ph\]**
 + A Lean formalization of the main results and the supporting arguments in the appendices is available [here](https://github.com/ERC-REGAL/mag_hk).
 
+### Density functionals for the Pauli-Fierz Hamiltonian
+[![](https://img.shields.io/badge/arxiv-2611.01208-red)](https://arxiv.org/abs/2611.01208)
++ Preprint: *Density functionals for the Pauli-Fierz Hamiltonian* available on [arXiv:2611.01208](https://arxiv.org/abs/2611.01208) **\[math-ph\]**
++ A Lean verification of the main proof structure is available [here](https://github.com/xyzw/qedft_pf_pub).
+
 ## Workshop on Density-Functional Theory in Oslo 2024
 The presentation slides for several of the talks given at the *Workshop on Quantum Theory: Foundations and Extensions of Density-Functional Theory* in Oslo are available in [this folder](https://github.com/ERC-REGAL/REGAL/tree/main/Workshop-DFT-Oslo-2024). The workshop was held at the OsloMet campus Pilestredet, from the 2nd to the 6th of December 2024. See the [workshop webpage](https://uni.oslomet.no/quantum/workshop-foundations-and-extensions-of-dft/) for further details. 
 
