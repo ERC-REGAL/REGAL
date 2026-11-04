@@ -23,7 +23,7 @@ Each name links to that person's talks and posters.
 + Former PhD Research Fellow (2023–2026): [V.H. Bakkestuen](https://github.com/ERC-REGAL/REGAL/tree/main/Talks/V.Bakkestuen) (at the University of Geneva since 1 October 2026), defended the PhD thesis [*Mathematical and Theoretical Aspects of Density-Functional Theory*](https://hdl.handle.net/11250/5519168) on 8 June 2026
 + PhD Research Fellow: [M. Lotfigolian](https://github.com/ERC-REGAL/REGAL/tree/main/Talks/M.Lotfigolian)
 + PhD Research Fellow: [V. Falmår](https://github.com/ERC-REGAL/REGAL/tree/main/Talks/V.Falmar)
-+ Master student (spring 2026): [F. Rumiz](https://github.com/ERC-REGAL/REGAL/tree/main/Talks/F.Rumiz), visiting the University of Oslo from the University of Trieste, master thesis in chemistry *Theoretical aspects of Kohn–Sham inversion in Density-Functional Theory*
++ Former master student (spring 2026): [F. Rumiz](https://github.com/ERC-REGAL/REGAL/tree/main/Talks/F.Rumiz), visiting the University of Oslo from the University of Trieste, master thesis in chemistry *Theoretical aspects of Kohn–Sham inversion in Density-Functional Theory*
 
 ## Publications
 
